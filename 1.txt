@@ -1,0 +1,17 @@
+Q.4 (a) Dockerise your FastAPI task-tracker application:
+(i) Create a Dockerfile using python:3.11-slim as the base image. Set an appropriate working direcotry, copy requirements.txt and install dependencies, copy requirements.txt and install dependencies, copy the application code, expose port 8000, and start the application using Uvicorn
+(ii) Ctreate a .dockerignore file to exclude .git/, .venv/, __pycache__/, and ,env.
+
+(b) Execute the following Docker operations and write the commands used:
+(i) Build the image with the named task-tracker-api and tag it latest.
+(ii) Run a container named task-tracker- container in detached mode and map host port 8080 to container port 8000.
+(iii) Verify the running container, open the application documentation in a browser , view the container logs , and the stop and remove the container
+(iv) Include screenshots of the successful image build , running container, and borswer response
+
+
+git init
+git branch -M main
+git add .gitignore main.py requirements.txt test_main.py .github
+git commit -m "Add FastAPI task tracker, pytest suite, and GitHub Actions CI"
+git remote add origin https://github.com/Divyam-2308/<your-repo-name>.git
+git push -u origin main
